@@ -1,3 +1,5 @@
+![Animated 3D banner with Sushant Buche’s name and rising bars](./sushant-buche-3d.gif)
+
 # Hi, I’m Sushant Buche
 
 I build full-stack applications and forecasting tools with .NET, TypeScript, and Python. My projects cover online storefronts, local forecasting dashboards, and tools for finding and reusing code.
