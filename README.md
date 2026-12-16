@@ -1,10 +1,17 @@
-![Animated 3D banner with Sushant Buche’s name and rising bars](./sushant-buche-3d.gif)
+![Animated 3D banner with Sushant Buche’s name and rising bars](./sushant-buche-3d.gif?v=2)
 
 # Hi, I’m Sushant Buche
 
-I build full-stack applications and forecasting tools with .NET, TypeScript, and Python. My projects cover online storefronts, local forecasting dashboards, and tools for finding and reusing code.
+I’m a full-stack .NET developer with 3+ years of experience building and supporting healthcare and insurance applications. As an Associate Software Developer Level II, I work on ASP.NET Core APIs, patient and caregiver workflows, and insurance claims integrations. My public projects explore applied forecasting, eCommerce, and AI automation.
 
-[Portfolio](https://sushant-buche-portfolio-mrbuche07-9789.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/sushant-buche/)
+[Portfolio](https://sushant-buche-portfolio-mrbuche07-9789.vercel.app/) · [Experience](https://sushant-buche-portfolio-mrbuche07-9789.vercel.app/experience) · [Résumé](https://sushant-buche-portfolio-mrbuche07-9789.vercel.app/resume) · [LinkedIn](https://www.linkedin.com/in/sushant-buche/)
+
+## What I work with
+
+- **Backend** — C#, .NET, ASP.NET Core, Entity Framework, and REST APIs
+- **Frontend** — Angular, TypeScript, and React
+- **Data and messaging** — SQL Server, PostgreSQL, Redis, and RabbitMQ
+- **Forecasting and automation** — Python, Streamlit, scikit-learn, and FastAPI
 
 ## Featured projects
 
@@ -16,15 +23,23 @@ A local Python and Streamlit dashboard that forecasts next-day flower sales, est
 
 ### [Modular eCommerce Platform](https://github.com/SushantBuche-107/modular-ecommerce-platform)
 
-A .NET 8 and Angular storefront with a product catalog, shopping cart, checkout, and an admin workspace. The project shows how the catalog, cart, and order services fit together and how features can be switched on and off.
+A .NET 8 and Angular storefront with a product catalog, shopping cart, checkout, and an admin workspace. Redis backs the cart and feature flags, and RabbitMQ carries order events between services.
 
-[Run locally with Docker](https://github.com/SushantBuche-107/modular-ecommerce-platform#local-run) · [Explore the architecture](https://github.com/SushantBuche-107/modular-ecommerce-platform#architecture)
+[Run locally with Docker](https://github.com/SushantBuche-107/modular-ecommerce-platform#local-run) · [Portfolio case study](https://sushant-buche-portfolio-mrbuche07-9789.vercel.app/projects/modular-ecommerce-platform)
 
 ### [AI Knowledge Base & Code Assistant](https://github.com/SushantBuche-107/ai-knowledge-base-code-assistant)
 
 A React and Flask app for searching uploaded code and technical notes by meaning. Ask a question in plain language and the chat assistant uses the closest matching file as context for its answer.
 
-[Setup guide](https://github.com/SushantBuche-107/ai-knowledge-base-code-assistant#getting-started) · [How it works](https://github.com/SushantBuche-107/ai-knowledge-base-code-assistant#how-it-works)
+[Setup guide](https://github.com/SushantBuche-107/ai-knowledge-base-code-assistant#getting-started) · [Portfolio case study](https://sushant-buche-portfolio-mrbuche07-9789.vercel.app/projects/ai-knowledge-base-code-assistant)
+
+I’m also building [AgentFlow](https://github.com/SushantBuche-107/agentflow), a FastAPI service that runs Python agents from YAML workflows, retries failed steps, and publishes results to Kafka. [Read the AgentFlow case study](https://sushant-buche-portfolio-mrbuche07-9789.vercel.app/projects/agentflow).
+
+## Writing
+
+- [Designing a finance flow](https://sushant-buche-portfolio-mrbuche07-9789.vercel.app/blog/finance-flow-ledgers) follows a payment through retries, ledger entries, and reconciliation.
+- [Inside an insurance claims flow](https://sushant-buche-portfolio-mrbuche07-9789.vercel.app/blog/ai-insurance-claims-flow) walks through document intake and preparing a case for human review.
+- [Build a first n8n agent workflow](https://sushant-buche-portfolio-mrbuche07-9789.vercel.app/blog/first-n8n-agent-workflow) covers inbox triage, retries, and when to hand the decision to a person.
 
 ## Selected contributions
 
