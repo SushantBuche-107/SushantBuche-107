@@ -1,6 +1,7 @@
 <picture>
-  <source media="(prefers-reduced-motion: reduce)" srcset="./sushant-buche-3d-still.png">
-  <img src="./sushant-buche-3d.gif?v=2" alt="Sushant Buche — Full-stack development and forecasting" width="960" height="248">
+  <source media="(prefers-reduced-motion: reduce)" srcset="./first-pass-still.webp">
+  <source media="(max-width: 767px)" srcset="./first-pass-mobile.gif">
+  <img src="./first-pass.gif" alt="A young developer types as a dashboard preview builds on his laptop" width="864">
 </picture>
 
 # Sushant Buche
